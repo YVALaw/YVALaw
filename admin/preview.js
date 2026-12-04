@@ -274,7 +274,7 @@
     yellow: { card: 'bg-yellow-400 rounded-3xl sm:rounded-[2rem] p-5 sm:p-8 flex flex-col justify-between', iconBox: 'w-10 h-10 bg-[#1b1e2b]/10 rounded-xl flex items-center justify-center mb-4 sm:mb-6', icon: 'w-5 h-5 text-[#1b1e2b]', value: 'text-4xl sm:text-5xl font-black text-[#1b1e2b] leading-none mb-2', label: 'text-[#1b1e2b]/70 font-bold text-[11px] sm:text-sm uppercase tracking-wider sm:tracking-widest', hover: 'text-[#1b1e2b]/60 text-xs font-medium leading-relaxed mt-3' },
     light: { card: 'bg-slate-50 border border-slate-100 rounded-3xl sm:rounded-[2rem] p-5 sm:p-8 flex flex-col justify-between', iconBox: 'w-10 h-10 bg-yellow-400/20 rounded-xl flex items-center justify-center mb-4 sm:mb-6', icon: 'w-5 h-5 text-yellow-500', value: 'text-4xl sm:text-5xl font-black text-[#1b1e2b] leading-none mb-2', label: 'text-slate-500 font-bold text-[11px] sm:text-sm uppercase tracking-wider sm:tracking-widest', hover: 'text-slate-400 text-xs font-medium leading-relaxed mt-3' }
   };
-  var STAT_ORDER = ['navy', 'yellow', 'light', 'light', 'navy', 'yellow'];
+  var STAT_ORDER = ['navy', 'yellow', 'navy', 'yellow'];
 
   function StatsPreview(props) {
     var stats = list(props, 'stats');
