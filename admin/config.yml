@@ -353,7 +353,7 @@ collections:
       - name: "stats"
         label: "About Numbers"
         file: "content/stats.json"
-        description: "The six number cards next to “Our Story” on the home page. Each position has a fixed color (navy, yellow, light), so dragging a card to another position changes its color."
+        description: "The four number cards next to “Our Story” on the home page. Each position has a fixed color (navy, yellow, navy, yellow), so dragging a card to another position changes its color."
         fields:
           - label: "Cards"
             label_singular: "Card"

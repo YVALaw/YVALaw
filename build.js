@@ -462,7 +462,7 @@ const STAT_STYLES = {
     hover: 'text-slate-400 hidden lg:block text-xs font-medium leading-relaxed mt-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300'
   }
 };
-const STAT_ORDER = ['navy', 'yellow', 'light', 'light', 'navy', 'yellow'];
+const STAT_ORDER = ['navy', 'yellow', 'navy', 'yellow']; // 4 cards since 2026-12-04 ("Law Firms Served" / "Assistants Placed" removed); each kept its colour
 const stats = readContent('stats').stats || [];
 const statCards = stats.flatMap((stat, i) => {
   const style = STAT_STYLES[STAT_ORDER[i % STAT_ORDER.length]];
@@ -1051,7 +1051,9 @@ console.log(`Built sitemap.xml — ${allPages.length} URL(s)`);
 
 // llms.txt — a plain summary for AI assistants (llmstxt.org): who YVA is, what it costs, and the pages that explain more.
 // Rebuilt on every deploy from the Prices form, Contact & Hours and content/pages, so it never goes stale.
-const statValue = label => (stats.find(st => String(st.label_en || '').toLowerCase() === label) || {}).value;
+// "Law firms served" / "Assistants placed" are no longer About cards (removed 2026-12-04) but stay key facts here.
+const STAT_FALLBACK = { 'law firms served': '50+', 'assistants placed': '100+' };
+const statValue = label => (stats.find(st => String(st.label_en || '').toLowerCase() === label) || {}).value || STAT_FALLBACK[label];
 const llms = [
   '# YVA Law Staffing',
   '',
